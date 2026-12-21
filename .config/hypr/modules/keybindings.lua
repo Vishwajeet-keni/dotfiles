@@ -1,8 +1,13 @@
--- ----------------------------------------------------------------------------------------------
--- KEYBINDINGS
+--  _  __          _     _           _ _
+-- | |/ /___ _   _| |__ (_)_ __   __| (_)_ __   __ _ ___
+-- | ' // _ \ | | | '_ \| | '_ \ / _` | | '_ \ / _` / __|
+-- | . \  __/ |_| | |_) | | | | | (_| | | | | | (_| \__ \
+-- |_|\_\___|\__, |_.__/|_|_| |_|\__,_|_|_| |_|\__, |___/
+--           |___/                             |___/
+-- ==============================================================================================
 -- https://wiki.hypr.land/Configuring/Basics/Binds/
 -- mainMod, terminal, fileManager, menu are declared as globals in hyprland.lua (the entry file)
--- ----------------------------------------------------------------------------------------------
+-- ==============================================================================================
 
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + E",      hl.dsp.exec_cmd(yazi_fileManager))
@@ -61,3 +66,6 @@ hl.bind("XF86AudioNext",  hl.dsp.exec_cmd("playerctl next"),       { locked = tr
 hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPlay",  hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPrev",  hl.dsp.exec_cmd("playerctl previous"),   { locked = true })
+
+-- ----------------------------------------------------------------------------------------------
+-- ----------------------------------------------------------------------------------------------

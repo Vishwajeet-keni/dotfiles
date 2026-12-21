@@ -97,6 +97,6 @@ hl.env("QT_STYLE_OVERRIDE", "kvantum")
 -- ----------------------------------------------------------------------------------------------
 require("modules/settings")
 require("modules/animations")
-require("modules/input")
-require("modules/binds")
+require("modules/inputs")
+require("modules/keybindings")
 require("modules/plugins")
