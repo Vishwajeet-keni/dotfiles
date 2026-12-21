@@ -47,6 +47,7 @@ if hl.plugin.dynamic_cursors then
 end
 
 
+
 if hl.plugin.hyprglass then
     local hg = hl.plugin.hyprglass
 
@@ -123,6 +124,35 @@ if hl.plugin.hyprglass then
         dark = { tint_color = 0x141418b0 },
     })
 end
+
+
+
+if hl.plugin and hl.plugin.hymission then
+    hl.config({
+        plugin = {
+            hymission = {
+                layout_engine = "natural",       -- macOS-like layout
+                workspace_strip_anchor = "left",  -- Mission Control strip at the top
+                workspace_strip_force_show = 1,  -- keep strip visible in forceall too
+                hide_hyprglass_during_overview = 1,
+
+                -- Optional: flip if swipe-up/down feels reversed
+                gesture_invert_vertical = 0,
+
+                -- Optional: hover-expand like macOS
+                selected_expand_scale = 1.18,
+                hover_expand_scale = 1.18,
+
+                -- Optional: makes SUPER+TAB behave like an Alt-Tab switcher
+                toggle_switch_mode = 1,
+                switch_toggle_auto_next = 1,
+                switch_release_key = "Super_L",
+            },
+        },
+    })
+end
+
+
 
 -- ----------------------------------------------------------------------------------------------
 -- ----------------------------------------------------------------------------------------------

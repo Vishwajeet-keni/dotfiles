@@ -28,9 +28,25 @@ hl.config({
 
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Gestures/
 hl.gesture({ fingers = 3, direction = "horizontal", action = "workspace" })
-hl.gesture({ fingers = 3, direction = "down", action = "close" })
--- Example per-device config
--- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Devices/ for more
+
+if hl.plugin and hl.plugin.hymission then
+    -- 3-finger horizontal workspace swipe (overview-aware)
+    hl.plugin.hymission.gesture({ fingers = 3, direction = "horizontal", action = "workspace" })
+
+    -- 3-finger vertical continuous Mission Control (swipe up/down to open & close)
+    hl.plugin.hymission.gesture({
+        fingers = 3,
+        direction = "vertical",
+        action = "toggle",
+        args = "forceall",
+    })
+else
+    -- Fallback while hymission isn't loaded yet
+    hl.gesture({ fingers = 3, direction = "horizontal", action = "workspace" })
+end
+
+hl.gesture({ fingers = 4, direction = "down", action = "close" })
+
 hl.device({ name = "epic-mouse-v1", sensitivity = -0.5 })
 
 -- ----------------------------------------------------------------------------------------------
