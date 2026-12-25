@@ -5,7 +5,7 @@
 -- /_/   \_\_| |_|_|_| |_| |_|\__,_|\__|_|\___/|_| |_|___/
 -- ==============================================================================================
 -- https://wiki.hypr.land/Configuring/Advanced-and-Cool/Animations/
--- ----------------------------------------------------------------------------------------------
+-- ==============================================================================================
 
 -- NOTE: your old config had "enabled = yes, please :" which was a leftover/typo (that trailing
 -- text did nothing). Cleaned up to a plain boolean below.

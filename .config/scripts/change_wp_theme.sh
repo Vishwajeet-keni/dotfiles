@@ -1,6 +1,6 @@
 #!/bin/bash
 
-WALLPAPER_DIR="$HOME/wallpapers/static"
+WALLPAPER_DIR="$HOME/Pictures/wallpapers/static"
 
 # Select wallpaper
 if [ -n "$1" ]; then

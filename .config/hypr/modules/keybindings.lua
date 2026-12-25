@@ -24,9 +24,10 @@ hl.bind(mainMod .. " + J",      hl.dsp.layout("togglesplit")) -- dwindle only; w
 
 hl.bind("switch:on:Lid Switch", hl.dsp.exec_cmd("hyprlock & systemctl suspend"), { locked = true })
 
-hl.bind("Print",         hl.dsp.exec_cmd('grim $HOME/Screenshots/$(date +\'%Y-%m-%d_%H-%M-%S\').png'))
-hl.bind("SHIFT + Print", hl.dsp.exec_cmd('grim -g "$(slurp)" $HOME/Screenshots/$(date +\'%Y-%m-%d_%H-%M-%S\').png'))
-hl.bind("CTRL + Print",  hl.dsp.exec_cmd('grim -g "$(slurp)" - | swappy -f - -o $HOME/Screenshots/$(date +\'%Y-%m-%d_%H-%M-%S\').png'))
+local screenshotDir = "$HOME/Pictures/Screenshots"
+hl.bind("Print",         hl.dsp.exec_cmd('mkdir -p "' .. screenshotDir .. '" && grim "' .. screenshotDir .. '/$(date +\'%Y-%m-%d_%H-%M-%S\').png"'))
+hl.bind("SHIFT + Print", hl.dsp.exec_cmd('mkdir -p "' .. screenshotDir .. '" && grim -g "$(slurp)" "' .. screenshotDir .. '/$(date +\'%Y-%m-%d_%H-%M-%S\').png"'))
+hl.bind("CTRL + Print",  hl.dsp.exec_cmd('mkdir -p "' .. screenshotDir .. '" && grim -g "$(slurp)" - | swappy -f - -o "' .. screenshotDir .. '/$(date +\'%Y-%m-%d_%H-%M-%S\').png"'))
 
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))

@@ -62,10 +62,10 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("hyprpm reload")
 
     -- eDP-1
-    hl.exec_cmd("sleep 1 && awww img ~/wallpapers/static/w1.jpg --output eDP-1")
+    hl.exec_cmd("sleep 1 && awww img ~Pictures/wallpapers/static/w1.jpg --output eDP-1")
 
     -- HDMI-A-1
-    hl.exec_cmd("sleep 1 && awww img ~/wallpapers/static/w1.jpg --output HDMI-A-1")
+    hl.exec_cmd("sleep 1 && awww img ~Pictures/wallpapers/static/w1.jpg --output HDMI-A-1")
 end)
 
 -- ----------------------------------------------------------------------------------------------
